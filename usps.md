@@ -1,0 +1,5 @@
+My name is Eric. I am coming from Illinois, but actually, I belong to Jamaica. That is where I was born but my parents brought me here during my school days, and now I am a citizen too. I studied commerce. Now I am doing commercial service. I started to help people who want to [change postal address](https://changepostaladdress.com/) here in this firm. I underwent intense training to do this job, in a swift manner. There are issues to note here without fail. It is not easy. There are some vitalities to not to forget. 
+
+The experts here are teaching that. The expertise of the indigenous is sure to help trainees like us by far. It is indeed quite interesting something to note down today, that I am helpful to some people on a daily basis, and make them profit out of my services. I feel proud for that. 
+
+There are so many other job offers coming in but I like to do this just because of that reason as I am paid well here, and I am trained to do this job well. Call me for assistance and I am happy to help you. Call our customer desk numbers through what you can reach me anytime. 
